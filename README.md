@@ -12,6 +12,7 @@ The backend was designed in **Oracle APEX**, modeling relationships between **em
 
 #### 📊 ERD Diagram
 
+<img width="791" height="503" alt="ERD" src="https://github.com/user-attachments/assets/89f53b91-7eb3-4ebe-9e74-7b82bca79707" />
 
 **Key Tables**
 | Table | Description |
