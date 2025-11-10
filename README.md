@@ -36,6 +36,7 @@ The first step was to design the database schema:
 - Defined relationships using **foreign keys** (`ITEM_ID`, `EMPLOYEE_ID`)
 - Created **RESTful APIs** in Oracle APEX for data retrieval and updates
 - Tested endpoints using Postman
+- Designed and developed the Oracle Apex application (Administration side functionalities)
 
 ### 2️⃣ Python Integration
 The **Python script** interacts with the Oracle APEX APIs to:
@@ -48,10 +49,11 @@ The **Python script** interacts with the Oracle APEX APIs to:
 All API URLs are stored securely in environment variables (`.env`):
 
 
-🧪 Technologies Used
-Layer	Technology
-Database	Oracle APEX
-API Framework	Oracle RESTful Web Services
-Scripting	Python (Requests, OpenCV, dotenv, Pillow)
-Design Tools	Draw.io / Oracle ERD
-Authentication	QR Code Verification
+## 🧪 Technologies Used
+- Layer	Technology
+- Database	Oracle APEX
+- Admin Dashboard   Oracle Apex Application Builder
+- API Framework	Oracle RESTful Web Services
+- Scripting	Python (Requests, OpenCV, dotenv, Pillow)
+- Design Tools	Draw.io / Oracle ERD
+- Authentication	QR Code Verification
